@@ -1,0 +1,27 @@
+
+  <div class="filter-container">
+    <h2>מחירי דלק לפי תקופה וסוג</h2>
+    <div class="filter-controls">
+      <label>
+        סוג דלק:
+        <select [(ngModel)]="selectedFuel" (change)="onFilterChange()">
+          <option *ngFor="let fuel of fuelTypes">{{ fuel }}</option>
+        </select>
+      </label>
+  
+      <label>
+        תקופה:
+        <select [(ngModel)]="selectedPeriod" (change)="onFilterChange()">
+          <option *ngFor="let p of periods">{{ p }}</option>
+        </select>
+      </label>
+
+      <label>
+        סוג גרף:
+        <select [(ngModel)]="selectgraphType" (change)="onFilterChange()">
+          <option *ngFor="let g of graphType"  [value]="g">{{ getChartLabe(g) }}</option>
+        </select>
+      </label>
+    </div>
+  </div>
+  

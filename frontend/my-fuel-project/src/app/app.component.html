@@ -1,0 +1,12 @@
+
+<nav class="navbar">
+    
+    <button (click)="logout()" *ngIf="isLoggedIn()">התנתקות</button>
+    <button routerLink="/login" *ngIf="!isLoggedIn()">התחברות</button>
+    <button routerLink="/register"  *ngIf="!isLoggedIn()">הרשמה</button>
+    <button routerLink="/fuel-view" *ngIf="isLoggedIn()">תצוגת מחיר דלק</button>
+    <button routerLink="/">עמוד הבית</button>
+  </nav>
+  
+  
+ <router-outlet></router-outlet>

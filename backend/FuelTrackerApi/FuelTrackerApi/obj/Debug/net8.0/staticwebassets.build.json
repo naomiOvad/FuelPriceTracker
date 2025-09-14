@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "9+SwgoR9cZo5QARoNijVtwCYIanH6RnKfLPoc0GcHLA=",
+  "Source": "FuelTrackerApi",
+  "BasePath": "_content/FuelTrackerApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

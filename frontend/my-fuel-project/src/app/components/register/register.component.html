@@ -1,0 +1,22 @@
+<h2>הרשמה</h2>
+
+<form #registerForm="ngForm" (ngSubmit)="register()" novalidate>
+ 
+    <input type="text" [(ngModel)]="user.username" name="username" required #username="ngModel"  placeholder="שם משתמש">
+    <span *ngIf="username.invalid && username.touched" class="error">חובה למלא שם משתמש</span>
+ 
+
+
+    <input type="password" [(ngModel)]="user.passwordHash" name="password" required #password="ngModel"  placeholder="סיסמה ">
+    <span *ngIf="password.invalid && password.touched" class="error">חובה למלא סיסמה</span>
+
+
+ 
+    <input type="email" [(ngModel)]="user.email" name="email" required email #email="ngModel" placeholder="אימייל ">
+    <span *ngIf="email.invalid && email.touched" class="error">יש להזין כתובת אימייל תקינה</span>
+
+
+  <button type="submit" [disabled]="registerForm.invalid">הרשם</button>
+</form>
+
+<div *ngIf="message" class="message">{{ message }}</div>

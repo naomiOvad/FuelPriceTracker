@@ -1,0 +1,61 @@
+/* אנימציה להופעה רכה */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  
+  .filter-container {
+    animation: fadeIn 0.6s ease-in-out;
+  }
+  
+  .filter-controls select {
+    transition: border 0.2s, background-color 0.3s;
+  }
+  
+  .filter-controls select:focus {
+    background-color: #f0f8ff;
+    border-color: #007acc;
+  }
+
+
+.filter-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+    direction: rtl;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .filter-container h2 {
+    font-size: 24px;
+    margin-bottom: 16px;
+    font-weight: bold;
+  }
+  
+  .filter-controls {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .filter-controls label {
+    font-weight: 500;
+    margin-inline-end: 6px;
+  }
+  
+  .filter-controls select {
+    padding: 6px 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: white;
+    cursor: pointer;
+    transition: border 0.2s;
+  }
+  
+  .filter-controls select:hover {
+    border-color: #888;
+  }
+  

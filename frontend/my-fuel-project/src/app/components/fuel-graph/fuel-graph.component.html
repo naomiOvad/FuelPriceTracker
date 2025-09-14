@@ -1,0 +1,18 @@
+
+  
+  <div *ngIf="barChartData.labels?.length; else noData">
+    <div class="chart-container">
+      <canvas baseChart
+              [data]="barChartData"
+              [type]="barChartType">
+      </canvas>
+    </div>
+  </div>
+  
+  <ng-template #noData>
+    <div class="no-data-message">
+      <i class="fas fa-info-circle"></i>
+      <p>אין נתונים להצגה בגרף</p>
+    </div>
+  </ng-template>
+  
