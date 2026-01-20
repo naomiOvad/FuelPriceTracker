@@ -20,7 +20,6 @@ Fuel price data is provided by the Israeli government portal (data.gov.il) and i
 - **Backend:** .NET Core Web API
 - **Database:** SQL Server
 - **Charts:** Angular Chart.js / ngx-charts
-- **Authentication:** JWT (JSON Web Token)
 
 
 
